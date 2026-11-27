@@ -1,0 +1,4 @@
+Hãy giải nén tệp ket_qua_BTL_XuLyAnh.zip tải từ Colab và chép 3 tệp sau vào đúng thư mục models/ này:
+1. mnist_cnn.keras
+2. az_cnn.keras
+3. shapes_cnn.keras

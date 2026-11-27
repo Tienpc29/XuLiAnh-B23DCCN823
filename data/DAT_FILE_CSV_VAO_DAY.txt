@@ -1,0 +1,2 @@
+Thư mục này dùng để lưu dữ liệu nếu bạn muốn tự huấn luyện lại trên máy cá nhân.
+Nếu bạn đã huấn luyện trên Colab và chép 3 tệp .keras vào thư mục models/, bạn KHÔNG cần bỏ gì vào thư mục data/ này để chạy app.py.

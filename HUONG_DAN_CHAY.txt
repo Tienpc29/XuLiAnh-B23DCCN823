@@ -1,0 +1,19 @@
+HƯỚNG DẪN CHẠY NHANH ỨNG DỤNG DEMO STREAMLIT (CHỈ 4 BƯỚC)
+=========================================================
+Bước 1: Giải nén tệp ket_qua_BTL_XuLyAnh.zip tải từ Colab, chép 3 tệp:
+        - mnist_cnn.keras
+        - az_cnn.keras
+        - shapes_cnn.keras
+        vào thư mục: BTL_XuLyAnh/models/
+
+Bước 2: Mở thư mục BTL_XuLyAnh bằng VS Code (hoặc mở CMD/Terminal tại thư mục này).
+
+Bước 3: Tạo môi trường ảo và cài thư viện (chỉ làm 1 lần đầu tiên):
+        python -m venv venv
+        venv\Scripts\activate        (Windows CMD)
+        pip install -r requirements.txt
+
+Bước 4: Chạy ứng dụng demo:
+        streamlit run app.py
+
+Trình duyệt sẽ tự mở địa chỉ http://localhost:8501
